@@ -1,0 +1,10 @@
+Enter the number of elements: 5
+Enter 5 elements:
+2
+3
+4
+6
+7
+
+Elements of the second array (in reverse order):
+7 6 4 3 2 
