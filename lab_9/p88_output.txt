@@ -1,0 +1,3 @@
+entr array:asdef tfgd cc
+enter num of char u want copy10
+asdef tfgd
