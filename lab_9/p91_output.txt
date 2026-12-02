@@ -1,0 +1,4 @@
+enter an integer:5
+
+square of 5 is 25
+ cube of 5 is 125
