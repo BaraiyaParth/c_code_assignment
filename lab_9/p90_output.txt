@@ -1,0 +1,3 @@
+enter a string:as dd e dw df gff s
+length with space:19
+length without space:13
