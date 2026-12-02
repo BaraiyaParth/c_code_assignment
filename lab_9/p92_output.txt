@@ -1,0 +1,6 @@
+enter the num of element:3
+enter 3integer:
+-3
+-5
+3
+the biggset num is :3
